@@ -52,7 +52,6 @@ a {
 .brand,
 .top-nav,
 .button-row,
-.filter-row,
 .site-footer {
   display: flex;
   align-items: center;
@@ -162,7 +161,6 @@ h3 {
 .module-grid p,
 .resume-main p,
 .resume-side p,
-.other-card small,
 .plain-list {
   color: var(--muted);
   line-height: 1.65;
@@ -208,10 +206,9 @@ h3 {
 }
 
 .button:hover,
-.filter-button:hover,
-.other-card:hover,
 .module-grid article:hover,
-.featured-card:hover {
+.featured-card:hover,
+.project-index-panel:hover {
   transform: translateY(-2px);
 }
 
@@ -220,7 +217,7 @@ h3 {
 .module-grid article,
 .resume-main,
 .resume-side,
-.other-card {
+.project-index-panel {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--panel);
@@ -241,8 +238,7 @@ h3 {
 .section-heading,
 .featured-grid,
 .module-grid,
-.resume-layout,
-.other-grid {
+.resume-layout {
   display: grid;
 }
 
@@ -536,53 +532,23 @@ h3 {
   font-weight: 800;
 }
 
-.filter-row {
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
-}
-
-.filter-button {
-  min-height: 38px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  padding: 8px 12px;
-  color: var(--muted);
-  background: #fff;
-  cursor: pointer;
-  font: inherit;
-  font-size: 0.86rem;
-  font-weight: 800;
-}
-
-.filter-button.is-active {
-  border-color: var(--teal);
-  color: #fff;
-  background: var(--teal);
-}
-
-.other-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.other-card {
-  min-height: 148px;
-  padding: 18px;
+.project-index-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  max-width: 760px;
+  padding: 22px;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
-.other-card[hidden] {
-  display: none;
-}
-
-.other-card span,
-.other-card small {
+.project-index-panel span,
+.project-index-panel strong {
   display: block;
 }
 
-.other-card span {
-  margin-bottom: 28px;
+.project-index-panel span {
+  margin-bottom: 6px;
   color: var(--blue);
   font-family: var(--mono);
   font-size: 0.72rem;
@@ -590,15 +556,8 @@ h3 {
   text-transform: uppercase;
 }
 
-.other-card strong {
-  display: block;
-  margin-bottom: 8px;
-}
-
-.center-row {
-  display: flex;
-  justify-content: center;
-  margin-top: 24px;
+.project-index-panel strong {
+  font-size: 1.1rem;
 }
 
 .site-footer {
@@ -627,8 +586,7 @@ h3 {
     min-height: auto;
   }
 
-  .module-grid,
-  .other-grid {
+  .module-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -680,16 +638,20 @@ h3 {
   .featured-card,
   .resume-main,
   .resume-side,
-  .other-card,
+  .project-index-panel,
   .module-grid article {
     width: 100%;
     min-width: 0;
   }
 
   .metric-grid,
-  .module-grid,
-  .other-grid {
+  .module-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-index-panel {
+    align-items: stretch;
+    flex-direction: column;
   }
 
   .button {
