@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Austin Tomlinson's ERCOT power-market analytics portfolio, trading desk toolkit, resume snapshot, and project links."
+  />
+  <title>Austin Tomlinson | ERCOT Analytics Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Austin Tomlinson portfolio home">
+      <span class="brand-mark">AT</span>
+      <span>Austin Tomlinson</span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#featured">Featured</a>
+      <a href="#modules">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#other-projects">Other Work</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-band">
+      <div class="hero-copy">
+        <p class="eyebrow">ERCOT analytics portfolio</p>
+        <h1>Power-market projects built around desk workflows.</h1>
+        <p class="hero-text">
+          Python, Streamlit, pandas, Plotly, and reporting workflows for real-time price monitoring,
+          DA/RT spread analysis, price spike review, load forecast error, storage analytics, and market notes.
+        </p>
+        <div class="button-row">
+          <a class="button primary" href="https://ercot-power-market-portfolio.vercel.app/" target="_blank" rel="noopener">Open portfolio</a>
+          <a class="button" href="https://atomlinsonc.github.io/ercot-desk-toolkit/" target="_blank" rel="noopener">Open desk toolkit</a>
+          <a class="button ghost" href="https://github.com/atomlinsonc" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <aside class="market-panel" aria-label="Portfolio project summary">
+        <div class="panel-topline">
+          <span>ERCOT Desk View</span>
+          <b>Mock data</b>
+        </div>
+        <div class="metric-grid">
+          <div>
+            <span>RT monitor</span>
+            <strong>$184.22</strong>
+            <small>Top interval</small>
+          </div>
+          <div>
+            <span>DA/RT miss</span>
+            <strong>-$41.80</strong>
+            <small>RT premium</small>
+          </div>
+          <div>
+            <span>Load error</span>
+            <strong>1,480 MW</strong>
+            <small>Largest miss</small>
+          </div>
+        </div>
+        <div class="chart-card" aria-hidden="true">
+          <div class="chart-line"></div>
+          <div class="chart-bars">
+            <span style="height: 34%"></span>
+            <span style="height: 52%"></span>
+            <span style="height: 41%"></span>
+            <span style="height: 67%"></span>
+            <span style="height: 49%"></span>
+            <span style="height: 86%"></span>
+            <span style="height: 60%"></span>
+            <span style="height: 72%"></span>
+          </div>
+        </div>
+        <p class="panel-note">
+          The current work uses synthetic/public-style ERCOT data and is framed as portfolio demonstration,
+          not trading advice.
+        </p>
+      </aside>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="section-heading compact">
+        <p class="eyebrow">Featured work</p>
+        <h2>The two sites combined into one story.</h2>
+      </div>
+
+      <div class="featured-grid">
+        <article class="featured-card">
+          <div class="card-visual dashboard-preview" aria-hidden="true">
+            <span class="window-bar"></span>
+            <div class="mini-tabs">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mini-chart"></div>
+            <div class="mini-table">
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="tag">Flagship app</p>
+            <h3>ERCOT Trading Desk Support Toolkit</h3>
+            <p>
+              A Streamlit toolkit for the desk day: morning market brief, real-time monitoring,
+              DA/RT spreads, price spike alerts, load forecast error, hub separation, and after-action reporting.
+            </p>
+            <ul class="plain-list">
+              <li>Ten integrated monitoring and reporting modules</li>
+              <li>Rule-based alert engine and desk-ready commentary</li>
+              <li>Clear mock-data methodology and limitations</li>
+            </ul>
+            <div class="button-row small">
+              <a class="button primary" href="https://ercot-desk-toolkit.streamlit.app/" target="_blank" rel="noopener">Launch app</a>
+              <a class="button" href="https://github.com/atomlinsonc/ercot-desk-toolkit" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="featured-card">
+          <div class="card-visual portfolio-preview" aria-hidden="true">
+            <span class="window-bar"></span>
+            <div class="module-stack">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="status-row">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="tag">Project system</p>
+            <h3>ERCOT Power Market Analytics Portfolio</h3>
+            <p>
+              A broader portfolio of focused ERCOT analysis workflows: dashboarding, spread analysis,
+              automated reports, event studies, battery arbitrage, and market rules tracking.
+            </p>
+            <ul class="plain-list">
+              <li>Six active project modules with GitHub links</li>
+              <li>Public-data-ready framing and repeatable workflows</li>
+              <li>Build notes tied to analyst questions</li>
+            </ul>
+            <div class="button-row small">
+              <a class="button primary" href="https://ercot-power-market-portfolio.vercel.app/" target="_blank" rel="noopener">Open site</a>
+              <a class="button" href="https://github.com/atomlinsonc/ercot-power-market-portfolio" target="_blank" rel="noopener">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="modules">
+      <div class="section-heading">
+        <p class="eyebrow">Project modules</p>
+        <h2>Show the work, then let the work speak.</h2>
+        <p>
+          Short descriptions for the core ERCOT projects, with the emphasis kept on analytical output and desk usefulness.
+        </p>
+      </div>
+
+      <div class="module-grid">
+        <article>
+          <span>01</span>
+          <h3>Real-Time Market Dashboard</h3>
+          <p>Monitors real-time prices, day-ahead comparisons, DA/RT spreads, load forecast error, and spike intervals.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/01_realtime_market_dashboard" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>DA/RT Spread Analysis</h3>
+          <p>Ranks market misses by settlement point, operating hour, and abnormal spread intervals.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/02_da_rt_spread_analysis" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Automated Morning Brief</h3>
+          <p>Generates a daily desk-style Markdown report with price summaries, alerts, spreads, and items to watch.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/03_automated_morning_market_brief" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Price Spike Event Studies</h3>
+          <p>Reviews high-price intervals with pre/post-event context, DA/RT spread, and load forecast error.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/04_price_spike_event_studies" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <article>
+          <span>05</span>
+          <h3>Battery Arbitrage Simulator</h3>
+          <p>Models charge, hold, discharge, state of charge, and gross margin from ERCOT-style prices.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/05_battery_arbitrage_simulator" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <article>
+          <span>06</span>
+          <h3>Market Rules Tracker</h3>
+          <p>Organizes NPRR research by topic, priority, market impact, and analyst notes for commentary.</p>
+          <a href="https://github.com/atomlinsonc/ercot-power-market-portfolio/tree/main/projects/06_ercot_market_rules_tracker" target="_blank" rel="noopener">GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <div class="section-heading compact">
+        <p class="eyebrow">Resume snapshot</p>
+        <h2>Economics teacher, data science graduate student, power-market analyst in training.</h2>
+      </div>
+
+      <div class="resume-layout">
+        <article class="resume-main">
+          <h3>Positioning</h3>
+          <p>
+            Austin-based high school economics and psychology teacher completing a master's degree in data science,
+            building practical ERCOT market analytics projects for trading desk support, market operations, asset optimization,
+            and commercial analytics roles.
+          </p>
+          <h3>Resume-ready project language</h3>
+          <p>
+            Developed ERCOT-style market monitoring tools that convert time-series price, load, and spread data into
+            automated morning briefs, real-time dashboards, price spike alerts, hub watchlists, and after-action reports.
+          </p>
+          <p>
+            Built Python analysis workflows using pandas, Plotly, and Streamlit to rank DA/RT market misses, flag abnormal
+            intervals, document possible market drivers, and communicate findings in desk-ready language.
+          </p>
+        </article>
+
+        <aside class="resume-side">
+          <div>
+            <h3>Target roles</h3>
+            <p>Power Market Analyst, Trading Analyst, RT Trading Support, Market Operations Analyst, Asset Optimization Analyst, Commercial Analytics, Risk Analyst.</p>
+          </div>
+          <div>
+            <h3>Core tools</h3>
+            <div class="pill-list">
+              <span>Python</span><span>pandas</span><span>NumPy</span><span>Plotly</span><span>Streamlit</span><span>SQL</span><span>Time series</span><span>Market reporting</span>
+            </div>
+          </div>
+          <div class="button-row small">
+            <a class="button primary" href="https://github.com/atomlinsonc" target="_blank" rel="noopener">GitHub profile</a>
+            <a class="button" href="https://atomlinsonc.github.io/" target="_blank" rel="noopener">Project index</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="other-projects">
+      <div class="section-heading">
+        <p class="eyebrow">Other projects</p>
+        <h2>Additional builds.</h2>
+        <p>Games, classroom economics tools, dashboards, and sports projects live in the broader project index.</p>
+      </div>
+
+      <div class="filter-row" aria-label="Project filters">
+        <button class="filter-button is-active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="sports">Sports</button>
+        <button class="filter-button" type="button" data-filter="game">Games</button>
+        <button class="filter-button" type="button" data-filter="economics">Economics</button>
+        <button class="filter-button" type="button" data-filter="data">Data</button>
+      </div>
+
+      <div class="other-grid">
+        <a class="other-card" data-category="finance" href="https://degenerates-tau.vercel.app" target="_blank" rel="noopener">
+          <span>Finance</span><strong>Degenerates</strong><small>Friends bet tracker.</small>
+        </a>
+        <a class="other-card" data-category="game" href="https://heatmap-guessr.vercel.app" target="_blank" rel="noopener">
+          <span>Game</span><strong>Heatmap Guessr</strong><small>Guess the TV show from its episode heatmap.</small>
+        </a>
+        <a class="other-card" data-category="sports" href="https://masters-pool-2026-sage.vercel.app" target="_blank" rel="noopener">
+          <span>Sports</span><strong>Masters Pool 2026</strong><small>Fantasy golf draft pool.</small>
+        </a>
+        <a class="other-card" data-category="sports" href="https://mlb-prediction-scoreboard.vercel.app" target="_blank" rel="noopener">
+          <span>Sports</span><strong>MLB Diamond Predictions</strong><small>Live prediction scoreboard.</small>
+        </a>
+        <a class="other-card" data-category="game" href="https://atomlinsonc.github.io/cognitive-bias-arcade/" target="_blank" rel="noopener">
+          <span>Game</span><strong>Cognitive Bias Arcade</strong><small>Mini-games about bias.</small>
+        </a>
+        <a class="other-card" data-category="game" href="https://atomlinsonc.github.io/gridly/" target="_blank" rel="noopener">
+          <span>Game</span><strong>Gridly</strong><small>Daily logic puzzle.</small>
+        </a>
+        <a class="other-card" data-category="data" href="https://atomlinsonc.github.io/Baseline/" target="_blank" rel="noopener">
+          <span>Data</span><strong>Baseline</strong><small>Daily snapshot of America.</small>
+        </a>
+        <a class="other-card" data-category="economics" href="https://atomlinsonc.github.io/inflation/" target="_blank" rel="noopener">
+          <span>Economics</span><strong>Inflation Lab</strong><small>Interactive classroom explainer.</small>
+        </a>
+      </div>
+
+      <div class="center-row">
+        <a class="button primary" href="https://atomlinsonc.github.io/" target="_blank" rel="noopener">See full project index</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Built by Austin Tomlinson.</span>
+    <a href="https://atomlinsonc.github.io/" target="_blank" rel="noopener">Project index</a>
+    <a href="https://github.com/atomlinsonc" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
